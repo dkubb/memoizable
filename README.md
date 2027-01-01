@@ -55,7 +55,7 @@ end
 
 One problem with this approach is that, if the return value is `false`, the
 value will still be computed each time the method is called. It also becomes
-unweildy for methods that grow to be longer than one line.
+unwieldy for methods that grow to be longer than one line.
 
 These problems can be solved by mixing-in the `Memoizable` module and memoizing
 the method.
